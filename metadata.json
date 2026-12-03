@@ -1,0 +1,6 @@
+{
+  "name": "PLAK(A)RA - Gizli Araç İletişim Platformu",
+  "description": "Plaka görünür. Numaran görünmez. Kişisel cep telefonu numaranızı afişe etmeden plaka üzerinden güvenle ve anında iletişim kurun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

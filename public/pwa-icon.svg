@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="70%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#020617" />
+    </radialGradient>
+    <linearGradient id="shieldGrad" x1="64" y1="48" x2="448" y2="464" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="35%" stop-color="#06b6d4" />
+      <stop offset="75%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    <linearGradient id="glyphGrad" x1="160" y1="120" x2="352" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67e8f9" />
+      <stop offset="45%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="handsetGrad" x1="160" y1="80" x2="352" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#67e8f9" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <filter id="neon" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  {/* Background */}
+  <rect width="512" height="512" rx="112" fill="url(#bgGlow)" />
+  <rect width="510" height="510" x="1" y="1" rx="111" stroke="#1e293b" stroke-width="2" />
+
+  {/* Outer Shield Shell with Safe-zone margin */}
+  <path
+    d="M256 64L416 136V256C416 352 344 432 256 460C168 432 96 352 96 256V136L256 64Z"
+    fill="#090d16"
+    stroke="url(#shieldGrad)"
+    stroke-width="14"
+    stroke-linejoin="round"
+  />
+
+  {/* Top Handset Calling Broadcast Waves */}
+  <path d="M210 115C238 100 274 100 302 115" stroke="#a5f3fc" stroke-width="8" stroke-linecap="round" filter="url(#neon)" />
+  <path d="M230 135C246 126 266 126 282 135" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" />
+
+  {/* Top Handset Receiver perched on apex */}
+  <rect x="180" y="145" width="28" height="34" rx="10" fill="url(#handsetGrad)" transform="rotate(-20 194 162)" />
+  <rect x="304" y="145" width="28" height="34" rx="10" fill="url(#handsetGrad)" transform="rotate(20 318 162)" />
+  <path d="M198 166C224 186 288 186 314 166" stroke="url(#handsetGrad)" stroke-width="18" stroke-linecap="round" />
+
+  {/* Lateral Vibration Ringing Waves */}
+  <path d="M148 260C136 280 136 310 148 330" stroke="#38bdf8" stroke-width="10" stroke-linecap="round" />
+  <path d="M364 260C376 280 376 310 364 330" stroke="#38bdf8" stroke-width="10" stroke-linecap="round" />
+
+  {/* Wide Slanted A Body */}
+  <path
+    d="M238 195H274L356 375H318L298 327H214L194 375H156L238 195Z"
+    fill="url(#glyphGrad)"
+    filter="url(#neon)"
+  />
+
+  {/* Inner Triangle Cut */}
+  <path d="M256 230L228 300H284L256 230Z" fill="#090d16" />
+
+  {/* Crossbar Handset / Calling Beacon */}
+  <rect x="202" y="303" width="24" height="28" rx="8" fill="#ffffff" transform="rotate(-15 214 317)" />
+  <rect x="286" y="303" width="24" height="28" rx="8" fill="#ffffff" transform="rotate(15 298 317)" />
+  <path d="M218 316C234 330 278 330 294 316" stroke="#ffffff" stroke-width="14" stroke-linecap="round" />
+  <circle cx="256" cy="265" r="9" fill="#38bdf8" />
+</svg>
